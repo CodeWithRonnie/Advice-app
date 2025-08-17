@@ -1,0 +1,31 @@
+:root {
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-green: #53ffaa;
+
+  --shade-dark: #202733;
+  --shade-medium: #313a48;
+  --shade-light: #4f5d74;
+  --shade-hightlight: #cee3e9;
+
+  --spacing-none: 0;
+  --spacing-s: 0.5;
+  --spacing-m: 1rem;
+  --spacing-l: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-2xl: 2.5rem;
+  --spacing-3xl: 5rem;
+
+  --font-s: 1.75rem/1.35 "Monrope";
+  --font-m: 1.5rem/1.35 "Monrope";
+  --font-l: 175rem/1.35 "Monrope";
+
+}
+
+*{
+  box-sizing: border-box;
+}
+
+body{
+  margin: 0;
+}
