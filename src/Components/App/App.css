@@ -6,7 +6,7 @@
   --shade-dark: #202733;
   --shade-medium: #313a48;
   --shade-light: #4f5d74;
-  --shade-hightlight: #cee3e9;
+  --shade-highlight: #cee3e9;
 
   --spacing-none: 0;
   --spacing-s: 0.5;
@@ -28,4 +28,93 @@
 
 body{
   margin: 0;
+  background: var(--shade-dark);
+}
+
+main{
+  background: var(--shade-medium);
+}
+
+.layout{ 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  padding: var(--spacing-m);
+}
+
+.content{
+  background: var(--shade-medium);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-l);
+  padding: var(--spacing-xl) var(--spacing-2xl) var(--spacing-3xl);
+  border-radius: 16px;
+  position: relative;
+  max-width: 30rem;
+  width: 100%;
+}
+
+.number{
+  font: var(--font-s);
+  color: var(--color-green);
+  margin: 0;
+  letter-spacing: 0.3em;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+.quote{
+  margin: 0;
+  font: var(--font-m);
+  color: var(--color-white);
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: 0.05em;
+}
+.decoration{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-s);
+  height: 16px;
+  width: 100%;
+}
+
+.Line{
+  height: 1px;
+  flex-grow: 1;
+  background: var(--shade-light);
+}
+.Stroke{
+  width: 6px;
+  height: 100%;
+  border-radius: 50px;
+  background: var(--shade-highlight);
+}
+.button{
+  height: 3rem;
+  width: 3rem;
+   border-radius: 50%;
+   background: var(--color-green);
+   border-width: 0;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   cursor: pointer;
+   position: absolute;
+   bottom: -1.5rem;
+}
+.button:hover{
+  box-shadow: 0 0 30px var(--color-green);
+}
+
+.button:active{
+ opacity: 0.8;
+}
+
+.icon{
+  height: 1.5rem;
+  width: 1.5rem;
+  fill: var(--shade-dark);
 }
